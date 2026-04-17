@@ -1,0 +1,26 @@
+{
+  "name": "LLM Inference Server",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "features": {},
+  "forwardPorts": [8080],
+  "portsAttributes": {
+    "8080": {
+      "label": "LLM Inference API",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": "pip install -r requirements.txt && python download_model.py",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ]
+    }
+  },
+  "remoteEnv": {
+    "API_KEY": "my-secret-key",
+    "N_CTX": "2048",
+    "N_THREADS": "4"
+  }
+}

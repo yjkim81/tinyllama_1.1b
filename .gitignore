@@ -1,0 +1,8 @@
+# .gitignore 파일 생성
+cat > .gitignore << EOF
+models/
+*.gguf
+*.bin
+__pycache__/
+*.pyc
+.env
