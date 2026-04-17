@@ -1,3 +1,6 @@
+# tinyllama_1.1b
+LLM test
+
 # LLM Inference Server (GitHub Codespaces)
 
 GitHub Codespaces에서 TinyLlama 오픈소스 LLM을 서빙하고
@@ -117,3 +120,6 @@ python test_api.py https://xxxx-8080.app.github.dev
 | 양자화 | Q4_K_M |
 | RAM 사용 | ~1.5 GB |
 | Codespaces 호환 | 4코어 8GB 이상 |
+=======
+
+
